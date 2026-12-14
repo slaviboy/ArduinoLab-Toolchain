@@ -1,0 +1,4 @@
+# What build.sh downloads and builds.
+/toolchain/avr/.cache/
+/toolchain/avr/dist/
+/toolchain/avr/logs/

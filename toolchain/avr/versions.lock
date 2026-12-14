@@ -1,0 +1,10 @@
+4ca09b53f83528ed6b73d2e212f03f659fedc7e16da6369f0ae7b6da5c0acf82  gnu-keyring.gpg  https://ftp.gnu.org/gnu/gnu-keyring.gpg
+e127a709cba24c76de8936cb7083dd768f28cd37eb010492e2f19b71eb1294e4  binutils-2.46.1.tar.xz  https://ftp.gnu.org/gnu/binutils/binutils-2.46.1.tar.xz
+43d12006876d390ea1644cfecfad56fc71871b884dcc4826a0af1a101f677d30  binutils-2.46.1.tar.xz.sig  https://ftp.gnu.org/gnu/binutils/binutils-2.46.1.tar.xz.sig
+752b6f567beac83159c77a7680b1316bdd784738bff9a9d070112c09da90f6d9  gcc-14.4.0.tar.xz  https://ftp.gnu.org/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz
+29c8798771c37fb13509dd06edfc16edefa78c262da5419ffa5621a41b130755  gcc-14.4.0.tar.xz.sig  https://ftp.gnu.org/gnu/gcc/gcc-14.4.0/gcc-14.4.0.tar.xz.sig
+92eb253d30cec94f2861a82d40d0b17ad79c0d95fce32b74ffccc26a70afb150  avr-libc-2.3.2.tar.bz2  https://github.com/avrdudes/avr-libc/releases/download/avr-libc-2_3_2-release/avr-libc-2.3.2.tar.bz2
+51aebb47bf90634b80e53d4897767841c65ad3a69eb6249937f12a874d9d7483  avr-libc-2.3.2.tar.bz2.sig  https://github.com/avrdudes/avr-libc/releases/download/avr-libc-2_3_2-release/avr-libc-2.3.2.tar.bz2.sig
+eae9326beb4158c386e39a356818031bd28f3124cf915f8c5b1dc4c7a36b4d7c  gmp-6.2.1.tar.bz2  https://gcc.gnu.org/pub/gcc/infrastructure/gmp-6.2.1.tar.bz2
+feced2d430dd5a97805fa289fed3fc8ff2b094c02d05287fd6133e7f1f0ec926  mpfr-4.1.0.tar.bz2  https://gcc.gnu.org/pub/gcc/infrastructure/mpfr-4.1.0.tar.bz2
+17503d2c395dfcf106b622dc142683c1199431d095367c6aacba6eec30340459  mpc-1.2.1.tar.gz  https://gcc.gnu.org/pub/gcc/infrastructure/mpc-1.2.1.tar.gz
